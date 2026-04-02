@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Seu Nome</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR PERSONALIZADO -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- NAVBAR -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <span class="nav__logo-bracket">&lt;</span>
+      <span class="nav__logo-name">luizm.b</span>
+      <span class="nav__logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#sobre">sobre</a></li>
+      <li><a href="#habilidades">skills</a></li>
+      <li><a href="#projetos">projetos</a></li>
+      <li><a href="#educacao">educação</a></li>
+      <li><a href="#contato">contato</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__grid-overlay"></div>
+    <div class="hero__content">
+      <p class="hero__tag">// desenvolvedor</p>
+      <h1 class="hero__title">
+        Olá, eu sou<br/>
+        <span class="hero__name" id="heroName">Seu Nome</span>
+      </h1>
+      <p class="hero__subtitle" id="heroSubtitle">
+        Desenvolvedor Full Stack · São Luís, MA
+      </p>
+      <p class="hero__desc" id="heroDesc">
+        Crio experiências digitais com código limpo, design intencional e foco em performance.
+      </p>
+      <div class="hero__actions">
+        <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+        <a href="#contato" class="btn btn--outline">Falar comigo</a>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__terminal">
+        <div class="terminal__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="terminal__title">~/portfolio</span>
+        </div>
+        <div class="terminal__body" id="terminalBody"></div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section sobre" id="sobre">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__num">01</span>
+        <h2 class="section__title">Sobre mim</h2>
+      </div>
+      <div class="sobre__grid">
+        <div class="sobre__text">
+          <p id="sobreP1">
+            Sou desenvolvedor apaixonado por tecnologia e resolução de problemas. Tenho experiência construindo aplicações web modernas do back ao front, sempre priorizando boas práticas e experiência do usuário.
+          </p>
+          <p id="sobreP2">
+            Quando não estou codando, estou estudando novas ferramentas, contribuindo para projetos open source ou explorando ideias criativas.
+          </p>
+          <div class="sobre__info">
+            <div class="info__item">
+              <span class="info__label">Localização</span>
+              <span class="info__value" id="location">São Luís, Maranhão</span>
+            </div>
+            <div class="info__item">
+              <span class="info__label">Disponibilidade</span>
+              <span class="info__value available" id="availability">Disponível para projetos</span>
+            </div>
+            <div class="info__item">
+              <span class="info__label">Experiência</span>
+              <span class="info__value" id="experience">+2 anos</span>
+            </div>
+          </div>
+        </div>
+        <div class="sobre__card">
+          <div class="sobre__avatar" id="avatarArea">
+            <!-- Coloque sua foto aqui substituindo o bloco abaixo -->
+            <div class="avatar__placeholder">
+              <span>SN</span><!-- suas iniciais -->
+            </div>
+          </div>
+          <div class="sobre__badge-list" id="badgeList">
+            <!-- Preenchido via JS (data.js) -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section class="section habilidades" id="habilidades">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Habilidades</h2>
+      </div>
+      <div class="skills__categories" id="skillsContainer">
+        <!-- Preenchido via JS (data.js) -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="section projetos" id="projetos">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__num">03</span>
+        <h2 class="section__title">Projetos</h2>
+      </div>
+      <div class="projects__filter" id="projectsFilter">
+        <button class="filter__btn active" data-filter="all">Todos</button>
+        <!-- Filtros gerados via JS -->
+      </div>
+      <div class="projects__grid" id="projectsGrid">
+        <!-- Preenchido via JS (data.js) -->
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCAÇÃO & CERTIFICAÇÕES -->
+  <section class="section educacao" id="educacao">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__num">04</span>
+        <h2 class="section__title">Educação & Certificações</h2>
+      </div>
+      <div class="edu__grid">
+        <div class="edu__col">
+          <h3 class="edu__col-title"><span>🎓</span> Formação</h3>
+          <div id="educacaoList"></div>
+          <h3 class="edu__col-title" style="margin-top:2.5rem"><span>🌐</span> Idiomas</h3>
+          <div id="idiomasList"></div>
+        </div>
+        <div class="edu__col">
+          <h3 class="edu__col-title"><span>📜</span> Certificações</h3>
+          <div id="certList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="section contato" id="contato">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__num">05</span>
+        <h2 class="section__title">Contato</h2>
+      </div>
+      <div class="contato__grid">
+        <div class="contato__text">
+          <p>Tem um projeto em mente ou quer bater um papo sobre tecnologia? Me manda uma mensagem!</p>
+          <div class="contato__links" id="contactLinks">
+            <!-- Preenchido via JS (data.js) -->
+          </div>
+        </div>
+        <form class="contato__form" id="contactForm">
+          <div class="form__group">
+            <label for="nameInput">Nome</label>
+            <input type="text" id="nameInput" placeholder="Seu nome" autocomplete="off" />
+          </div>
+          <div class="form__group">
+            <label for="emailInput">E-mail</label>
+            <input type="email" id="emailInput" placeholder="seu@email.com" />
+          </div>
+          <div class="form__group">
+            <label for="msgInput">Mensagem</label>
+            <textarea id="msgInput" rows="5" placeholder="Olá, tenho um projeto..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar mensagem</button>
+          <p class="form__note">* Formulário de demonstração. Configure seu backend ou Formspree para receber mensagens.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__copy">
+        <span id="footerName">Seu Nome</span> · Feito com <span class="heart">♥</span> e muito café · <span id="footerYear"></span>
+      </p>
+      <p class="footer__tech">HTML · CSS · JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
