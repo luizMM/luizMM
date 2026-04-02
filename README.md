@@ -1,104 +1,119 @@
-# 🚀 Portfólio Pessoal
+<div align="center">
 
-Portfólio minimalista com estética tech — HTML, CSS e JavaScript puro.
-Sem frameworks, sem dependências. Funciona diretamente no VS Code.
+# Luiz Miguel Berredo
 
----
+**Engenharia de Computação · Insper · São Paulo, SP**
 
-## 📁 Estrutura
+[![AI Engineering](https://img.shields.io/badge/AI%20Engineering-00e5ff?style=flat-square&logo=openai&logoColor=black)](.)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](.)
+[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](.)
+[![LLMs](https://img.shields.io/badge/LLMs-7c3aed?style=flat-square&logoColor=white)](.)
+[![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)](.)
+[![FreeRTOS](https://img.shields.io/badge/FreeRTOS-00878A?style=flat-square)](.)
 
-```
-portfolio/
-├── index.html          ← Página principal
-├── css/
-│   └── style.css       ← Estilos (não precisa editar)
-├── js/
-│   ├── data.js         ← ✏️ EDITE AQUI — suas informações
-│   └── main.js         ← Lógica (não precisa editar)
-└── assets/
-    └── (coloque sua foto aqui)
-```
+Estudante de Engenharia de Computação no **Insper** com foco em **AI Engineering**, sistemas LLM, infraestrutura cloud e desenvolvimento embarcado.
+Buscando estágio em **AI Engineering** ou **Engenharia de Software**.
 
----
+📍 São Paulo, SP &nbsp;|&nbsp; 📧 luizmmb1@al.insper.edu.br
 
-## ✏️ Como personalizar
-
-**Edite APENAS o arquivo `js/data.js`** — todas as suas informações ficam lá:
-
-| Seção           | O que editar                        |
-|-----------------|-------------------------------------|
-| `nome`          | Seu nome completo                   |
-| `subtitulo`     | Cargo / localização                 |
-| `sobre`         | Parágrafos de apresentação          |
-| `iniciais`      | Iniciais do avatar (ex: "JS")       |
-| `badges`        | Seus destaques pessoais             |
-| `habilidades`   | Skills com categorias e % de nível  |
-| `projetos`      | Seus projetos com links             |
-| `contato`       | Links das suas redes sociais        |
-| `terminalLinhas`| Texto do terminal animado no hero   |
+</div>
 
 ---
 
-## 🖼️ Adicionar foto
+## 🤖 Habilidades Técnicas
 
-1. Coloque sua foto em `assets/foto.jpg`
-2. No `css/style.css`, encontre `.avatar__placeholder` e adicione:
+**Linguagens**
 
-```css
-.avatar__placeholder {
-  background-image: url('../assets/foto.jpg');
-  background-size: cover;
-  background-position: center;
-}
-```
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
----
+**IA & Machine Learning**
 
-## 🌐 Visualizar no VS Code
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-### Opção 1: Live Server (recomendado)
-1. Instale a extensão **Live Server** no VS Code
-2. Clique com botão direito em `index.html`
-3. Clique em **"Open with Live Server"**
-4. O site abre automaticamente em `http://localhost:5500`
+**Cloud & Infraestrutura**
 
-### Opção 2: Abrir direto no navegador
-- Dê duplo clique em `index.html`
-- O site abre no seu navegador padrão
-- *Nota: o cursor personalizado pode não funcionar neste modo*
+![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
----
+**Banco de Dados**
 
-## 📬 Ativar o formulário de contato
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 
-O formulário é demonstração por padrão. Para receber mensagens reais:
+**Hardware & Embarcados**
 
-**Usando Formspree (gratuito):**
-1. Crie conta em [formspree.io](https://formspree.io)
-2. Crie um novo form e copie seu endpoint (ex: `https://formspree.io/f/xabcdefg`)
-3. Em `index.html`, altere a tag `<form>`:
-   ```html
-   <form class="contato__form" id="contactForm" 
-         action="https://formspree.io/f/SEU_ID" method="POST">
-   ```
-4. Remova o `e.preventDefault()` em `main.js`
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi%20Pico-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![FreeRTOS](https://img.shields.io/badge/FreeRTOS-00878A?style=flat-square)](.)
+`POSIX · Threads · I2C · UART · ADC/PWM`
 
 ---
 
-## 🚀 Deploy gratuito
+## 🚀 Projetos em Destaque
 
-- **Vercel**: Arraste a pasta em [vercel.com](https://vercel.com)
-- **Netlify**: Arraste a pasta em [netlify.com](https://netlify.com)
-- **GitHub Pages**: Suba para um repo e ative em Settings → Pages
+### 👻 Sistema Ghost
+> Assistente de IA autônomo com pipeline completo — STT via **Whisper**, LLMs via API com encadeamento de prompts e automações, TTS e integração física com **Raspberry Pi**.
+
+`Python` `C` `LLMs (OpenAI/Groq)` `Whisper` `Raspberry Pi`
 
 ---
 
-## 🎨 Customizar cores
+### ☁️ Infraestrutura de Nuvem Privada
+> Deploy de aplicações em **OpenStack** com MaaS e Juju. Configuração de redes virtuais SDN, VMs, IaC, SLA e estratégias de Disaster Recovery em ambiente bare-metal.
 
-No `css/style.css`, as variáveis de cor ficam no topo em `:root`:
+`OpenStack` `MaaS` `Juju` `IaC` `Linux`
 
-```css
---accent:  #00e5ff;   /* ciano (cor principal) */
---accent2: #7c3aed;   /* roxo (cor secundária) */
---bg:      #0a0a0f;   /* fundo escuro */
-```
+---
+
+### 🎮 Computação Embarcada — APS
+> Jogo **Genius** em baremetal e controle Bluetooth para jogo com **FreeRTOS** no Raspberry Pi Pico. Integração de sensores IMU MPU6050 via I2C.
+
+`C` `FreeRTOS` `Raspberry Pi Pico` `Bluetooth` `I2C`
+
+---
+
+### 📊 Pipelines de Machine Learning
+> Modelos preditivos com Scikit-Learn aplicando **CRISP-DM**, PCA, K-Means, UMAP e t-SNE. Projetos com datasets Titanic e California Housing com feature engineering e prevenção de data leakage.
+
+`Python` `Scikit-Learn` `Pandas` `NumPy` `Jupyter`
+
+---
+
+### 🧵 Web Downloader Multithreaded
+> Aplicação de rede em C com concorrência POSIX: threads, semáforos, mutexes e barreiras. Finder Thread para busca paralela de recursos.
+
+`C` `POSIX` `Threads` `Redes`
+
+---
+
+## 🎓 Educação & Certificações
+
+| | |
+|---|---|
+| 🎓 **Engenharia de Computação** | Insper · São Paulo, SP · Ago 2022 — Jan 2028 |
+| 📜 **Fundamentals of Accelerated Computing with OpenACC** | NVIDIA · 2025 |
+| 🌐 **Inglês** | Avançado — B2.1 |
+
+---
+
+## 📬 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/luizmmb)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/luizmmb)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:luizmmb1@al.insper.edu.br)
+
+---
+
+<div align="center">
+<sub>⚡ Portfólio completo em <a href="https://github.com/luizmmb/luizmmb">luizmmb.github.io</a></sub>
+</div>
