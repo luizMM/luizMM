@@ -7,7 +7,7 @@
 const DATA = {
 
   // ─── INFORMAÇÕES PESSOAIS ─────────────────────────────────
-  nome: "Luiz Miguel Berredo",
+  nome: "Luiz Miguel Moraes Berredo",
   subtitulo: "Engenharia de Computação · Insper · São Paulo, SP",
   descricao: "Estudante de Engenharia de Computação focado em AI Engineering, sistemas LLM, cloud e desenvolvimento de aplicações escaláveis.",
   localizacao: "São Paulo, SP",

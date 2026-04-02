@@ -1,6 +1,6 @@
 <div align="center">
 
-# Luiz Miguel Berredo
+# Luiz Miguel Moraes Berredo
 
 **Engenharia de Computação · Insper · São Paulo, SP**
 
