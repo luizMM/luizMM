@@ -115,5 +115,5 @@ Buscando estágio em **AI Engineering** ou **Engenharia de Software**.
 ---
 
 <div align="center">
-<sub>⚡ Portfólio completo em <a href="https://github.com/luizmmb/luizmmb">luizmmb.github.io</a></sub>
+<sub>⚡ Portfólio completo em <a href="https://luizmm.github.io/luizMM/">luizmmb.github.io</a></sub>
 </div>
