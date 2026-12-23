@@ -1,15 +1,15 @@
 <div align="center">
 
-# Luiz Miguel Berredo
+# Luiz Miguel Moraes Berredo
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/digitando-dark.svg"><img src="assets/digitando-light.svg" alt="AI Engineering, Cloud e infraestrutura, Sistemas embarcados"></picture>
 
 Engenharia de Computação no Insper, São Paulo.<br>
 Procuro estágio em AI Engineering ou Engenharia de Software.
 
-[Portfólio](https://luizmm.github.io/luizMM/) · [LinkedIn](https://linkedin.com/in/luizmmb) · [Email](mailto:luizmmb1@al.insper.edu.br)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=true&profanity=false&hide_remaster=false&bar_color=8e4eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
-<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;background_color=000000&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;mode=dark&amp;bar_color=8e4eb1&amp;bar_color_cover=false" width="360" alt="Tocando agora no Spotify"></a>
+<!-- <a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;background_color=000000&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;mode=dark&amp;bar_color=8e4eb1&amp;bar_color_cover=false" width="360" alt="Tocando agora no Spotify"></a> -->
 
 <br>
 
