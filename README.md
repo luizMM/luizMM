@@ -1,119 +1,42 @@
 <div align="center">
 
-# Luiz Miguel Moraes Berredo
+# Luiz Miguel Berredo
 
-**Engenharia de Computação · Insper · São Paulo, SP**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/digitando-dark.svg"><img src="assets/digitando-light.svg" alt="AI Engineering, Cloud e infraestrutura, Sistemas embarcados"></picture>
 
-[![AI Engineering](https://img.shields.io/badge/AI%20Engineering-00e5ff?style=flat-square&logo=openai&logoColor=black)](.)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](.)
-[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](.)
-[![LLMs](https://img.shields.io/badge/LLMs-7c3aed?style=flat-square&logoColor=white)](.)
-[![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)](.)
-[![FreeRTOS](https://img.shields.io/badge/FreeRTOS-00878A?style=flat-square)](.)
+Engenharia de Computação no Insper, São Paulo.<br>
+Procuro estágio em AI Engineering ou Engenharia de Software.
 
-Estudante de Engenharia de Computação no **Insper** com foco em **AI Engineering**, sistemas LLM, infraestrutura cloud e desenvolvimento embarcado.
-Buscando estágio em **AI Engineering** ou **Engenharia de Software**.
+[Portfólio](https://luizmm.github.io/luizMM/) · [LinkedIn](https://linkedin.com/in/luizmmb) · [Email](mailto:luizmmb1@al.insper.edu.br)
 
-📍 São Paulo, SP &nbsp;|&nbsp; 📧 luizmmb1@al.insper.edu.br
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.svg"><img src="assets/icons-light.svg" width="640" alt="Python, C, C++, C#, TypeScript, React, FastAPI, Unity, AWS, DynamoDB, MongoDB, Redis, MySQL, Linux, Raspberry Pi e Git"></picture>
 
 </div>
 
----
+<br>
 
-## 🤖 Habilidades Técnicas
+### Projetos
 
-**Linguagens**
+**[Barenn](https://github.com/luizMM/awful-barenn)** · Rede neural em C++ que deixei 4,8× mais rápida na CPU e depois portei para CUDA.<br>
+**[GameVault](https://github.com/luizMM/marketplace)** · Marketplace na AWS com pagamentos assíncronos via Lambda, feito em dupla.<br>
+**[Got 2 Survive](https://github.com/luizMM/project-unity-got-2-survive)** · Jogo de sobrevivência em Unity e C#, com quatro fases.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-**IA & Machine Learning**
-
-![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**Cloud & Infraestrutura**
-
-![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Banco de Dados**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-
-**Hardware & Embarcados**
-
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi%20Pico-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-00878A?style=flat-square)](.)
-`POSIX · Threads · I2C · UART · ADC/PWM`
-
----
-
-## 🚀 Projetos em Destaque
-
-### 👻 Sistema Ghost
-> Assistente de IA autônomo com pipeline completo — STT via **Whisper**, LLMs via API com encadeamento de prompts e automações, TTS e integração física com **Raspberry Pi**.
-
-`Python` `C` `LLMs (OpenAI/Groq)` `Whisper` `Raspberry Pi`
-
----
-
-### ☁️ Infraestrutura de Nuvem Privada
-> Deploy de aplicações em **OpenStack** com MaaS e Juju. Configuração de redes virtuais SDN, VMs, IaC, SLA e estratégias de Disaster Recovery em ambiente bare-metal.
-
-`OpenStack` `MaaS` `Juju` `IaC` `Linux`
-
----
-
-### 🎮 Computação Embarcada — APS
-> Jogo **Genius** em baremetal e controle Bluetooth para jogo com **FreeRTOS** no Raspberry Pi Pico. Integração de sensores IMU MPU6050 via I2C.
-
-`C` `FreeRTOS` `Raspberry Pi Pico` `Bluetooth` `I2C`
-
----
-
-### 📊 Pipelines de Machine Learning
-> Modelos preditivos com Scikit-Learn aplicando **CRISP-DM**, PCA, K-Means, UMAP e t-SNE. Projetos com datasets Titanic e California Housing com feature engineering e prevenção de data leakage.
-
-`Python` `Scikit-Learn` `Pandas` `NumPy` `Jupyter`
-
----
-
-### 🧵 Web Downloader Multithreaded
-> Aplicação de rede em C com concorrência POSIX: threads, semáforos, mutexes e barreiras. Finder Thread para busca paralela de recursos.
-
-`C` `POSIX` `Threads` `Redes`
-
----
-
-## 🎓 Educação & Certificações
-
-| | |
-|---|---|
-| 🎓 **Engenharia de Computação** | Insper · São Paulo, SP · Ago 2022 — Jan 2028 |
-| 📜 **Fundamentals of Accelerated Computing with OpenACC** | NVIDIA · 2025 |
-| 🌐 **Inglês** | Avançado — B2.1 |
-
----
-
-## 📬 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/luizmmb)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/luizmmb)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:luizmmb1@al.insper.edu.br)
-
----
+<br>
 
 <div align="center">
-<sub>⚡ Portfólio completo em <a href="https://luizmm.github.io/luizMM/">luizmmb.github.io</a></sub>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/estatisticas-dark.svg"><img src="assets/estatisticas-light.svg" alt="Estatísticas do GitHub"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/linguagens-dark.svg"><img src="assets/linguagens-light.svg" alt="Linguagens mais usadas"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sequencia-dark.svg"><img src="assets/sequencia-light.svg" alt="Total de contribuições e sequência de dias"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/repositorios-dark.svg"><img src="assets/repositorios-light.svg" alt="Repositórios onde mais contribuí"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendario-dark.svg"><img src="assets/calendario-light.svg" alt="Calendário 3D de contribuições no último ano"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/horarios-dark.svg"><img src="assets/horarios-light.svg" alt="Commits por horário do dia"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/semana-dark.svg"><img src="assets/semana-light.svg" alt="Commits por dia da semana"></picture>
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&cover_image=true&theme=natemoo-re&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=8e4eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+
 </div>
