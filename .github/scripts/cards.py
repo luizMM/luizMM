@@ -16,6 +16,15 @@ from zoneinfo import ZoneInfo
 
 USER = "luizMM"
 FRASES = ["AI Engineering", "Cloud e infraestrutura", "Sistemas embarcados"]
+# Cards de projeto: arquivo, nome, numero, legenda, descricao em duas linhas e tecnologias.
+PROJETOS = [
+    ("projeto-agente", "Agente LLM supervisionado", "100%", "local, com Ollama",
+     ("Agente que testa segurança web e", "só age com aprovação. Em dupla."), "Python · Qwen3 · Ollama · Docker"),
+    ("projeto-barenn", "Barenn", "4,8×", "mais rápida na CPU",
+     ("Rede neural em C++ que otimizei", "e depois portei para CUDA."), "C++ · CUDA · AVX2 · OpenMP"),
+    ("projeto-gamevault", "GameVault", "7", "serviços da AWS",
+     ("Marketplace com pagamentos", "assíncronos, feito em dupla."), "FastAPI · React · Lambda"),
+]
 # Arquivos de shader que o Unity gera sozinho distorcem o card de linguagens.
 LINGUAGENS_IGNORADAS = {"ShaderLab", "HLSL"}
 OUT = Path(__file__).resolve().parents[2] / "assets"
@@ -243,6 +252,18 @@ def card_calendario(d, t):
     return svg(w, h, t, "Calendário 3D de contribuições no último ano", corpo)
 
 
+def card_projeto(nome, numero, legenda, descricao, techs):
+    def desenhar(d, t):
+        w = 265
+        seta = f'<path d="M{w - 29} 31l8-8m-6.5 0h6.5v6.5" fill="none" stroke="{t["fraco"]}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
+        corpo = txt(20, 32, nome, "t") + seta
+        corpo += f'<text x="20" y="78" class="g">{escape(numero)}<tspan dx="8" style="font-size:13px">{escape(legenda)}</tspan></text>'
+        corpo += "".join(txt(20, 108 + 19 * i, linha, "f") for i, linha in enumerate(descricao))
+        corpo += f'<path d="M20 145.5H{w - 20}" stroke="{t["borda"]}"/>' + txt(20, 168, techs, "f p")
+        return svg(w, H, t, f"{nome}: {numero} {legenda}", corpo)
+    return desenhar
+
+
 def digitando(d, t):
     w, h, passo, total = 420, 32, 11, 5 * len(FRASES)
     corpo = '<g class="m">'
@@ -267,7 +288,8 @@ def digitando(d, t):
 
 CARDS = dict(digitando=digitando, estatisticas=card_stats, linguagens=card_linguagens,
              sequencia=card_sequencia, repositorios=card_repos, calendario=card_calendario,
-             horarios=card_horarios, semana=card_semana)
+             horarios=card_horarios, semana=card_semana,
+             **{arquivo: card_projeto(*resto) for arquivo, *resto in PROJETOS})
 
 
 def main():

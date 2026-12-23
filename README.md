@@ -9,23 +9,17 @@ Procuro estágio em AI Engineering ou Engenharia de Software.
 
 [Portfólio](https://luizmm.github.io/luizMM/) · [LinkedIn](https://linkedin.com/in/luizmmb) · [Email](mailto:luizmmb1@al.insper.edu.br)
 
+<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;background_color=000000&amp;interchange=false&amp;profanity=false&amp;hide_remaster=false&amp;mode=dark&amp;bar_color=8e4eb1&amp;bar_color_cover=false" width="360" alt="Tocando agora no Spotify"></a>
+
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons-dark.svg"><img src="assets/icons-light.svg" width="640" alt="Python, C, C++, C#, TypeScript, React, FastAPI, Unity, AWS, DynamoDB, MongoDB, Redis, MySQL, Linux, Raspberry Pi e Git"></picture>
 
-</div>
-
 <br>
 
-### Projetos
-
-**[Barenn](https://github.com/luizMM/awful-barenn)** · Rede neural em C++ que deixei 4,8× mais rápida na CPU e depois portei para CUDA.<br>
-**[GameVault](https://github.com/luizMM/marketplace)** · Marketplace na AWS com pagamentos assíncronos via Lambda, feito em dupla.<br>
-**[Got 2 Survive](https://github.com/luizMM/project-unity-got-2-survive)** · Jogo de sobrevivência em Unity e C#, com quatro fases.
-
-<br>
-
-<div align="center">
+<a href="https://github.com/guedera/pf-techack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-agente-dark.svg"><img src="assets/projeto-agente-light.svg" alt="Agente LLM supervisionado: agente com modelo local que testa segurança web e só age com aprovação humana, feito em dupla"></picture></a>
+<a href="https://github.com/luizMM/awful-barenn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-barenn-dark.svg"><img src="assets/projeto-barenn-light.svg" alt="Barenn: rede neural em C++ que deixei 4,8× mais rápida na CPU e depois portei para CUDA"></picture></a>
+<a href="https://github.com/luizMM/marketplace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projeto-gamevault-dark.svg"><img src="assets/projeto-gamevault-light.svg" alt="GameVault: marketplace com pagamentos assíncronos em 7 serviços da AWS, feito em dupla"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/estatisticas-dark.svg"><img src="assets/estatisticas-light.svg" alt="Estatísticas do GitHub"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/linguagens-dark.svg"><img src="assets/linguagens-light.svg" alt="Linguagens mais usadas"></picture>
@@ -36,7 +30,5 @@ Procuro estágio em AI Engineering ou Engenharia de Software.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/horarios-dark.svg"><img src="assets/horarios-light.svg" alt="Commits por horário do dia"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/semana-dark.svg"><img src="assets/semana-light.svg" alt="Commits por dia da semana"></picture>
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&cover_image=true&theme=spotify-embed&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=8e4eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 </div>
