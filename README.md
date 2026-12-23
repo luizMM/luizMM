@@ -37,6 +37,6 @@ Procuro estágio em AI Engineering ou Engenharia de Software.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/horarios-dark.svg"><img src="assets/horarios-light.svg" alt="Commits por horário do dia"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/semana-dark.svg"><img src="assets/semana-light.svg" alt="Commits por dia da semana"></picture>
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&cover_image=true&theme=natemoo-re&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=8e4eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=kbk4mwenooirz94fiff3mo731&cover_image=true&theme=spotify-embed&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=8e4eb1&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 </div>
